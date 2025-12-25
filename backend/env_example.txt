@@ -1,0 +1,16 @@
+# 环境变量配置示例
+# 将此文件重命名为 .env 并填入实际的API密钥
+
+# OpenAI配置（可选）
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-3.5-turbo
+
+# HuggingFace配置（可选）
+HUGGINGFACE_API_KEY=your_huggingface_api_key_here
+HUGGINGFACE_MODEL=facebook/bart-large-cnn
+
+# 注意：
+# 1. 如果不使用AI增强功能，可以不配置API密钥
+# 2. 使用时请将 your_*_api_key_here 替换为实际的密钥
+# 3. 请勿将包含真实密钥的 .env 文件提交到版本控制系统
+
